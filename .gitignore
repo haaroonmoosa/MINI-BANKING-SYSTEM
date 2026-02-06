@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.localized
+
+# Python
+__pycache__/
+*.pyc
+*.save
+
+# Media
+*.mov
+*.mp4
+*.png
+
+# Xcode junk
+xcuserdata/
+*.xcuserstate
+*.xcodeproj
+DerivedData/
+
+# Misc
+basics/
+SwiftUI-Weather/

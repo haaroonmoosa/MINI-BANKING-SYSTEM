@@ -1,4 +1,0 @@
-accounts = {}
-
-def create_account():
-    acc_no = input("Enter account number: ")
